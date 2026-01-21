@@ -1,0 +1,12 @@
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pandas>=2.2.0
+numpy>=1.26.0
+pydantic>=2.6.0
+python-multipart
+openai>=1.0.0
+requests
+websocket-client
+redis
+httpx
+python-dotenv

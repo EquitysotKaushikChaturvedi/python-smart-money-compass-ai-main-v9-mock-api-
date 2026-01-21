@@ -1,0 +1,25 @@
+# Security
+.env
+.env.local
+config.local.py
+__pycache__/
+*.pyc
+*.log
+
+# Data & Output (Local Only)
+offline_results/
+offline_trade_summary/
+backtest_data/
+logs/
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.gemini/
+
+# Virtual Env
+.venv/
+venv/
+env/
